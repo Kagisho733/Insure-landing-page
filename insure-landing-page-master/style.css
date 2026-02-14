@@ -1,0 +1,100 @@
+.Container{
+    display: flex;
+    justify-content: space-between;
+   
+   
+}
+
+li{
+    list-style: none;
+    
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+    
+}
+
+.Container2{
+    background-color: hsl(256, 26%, 20%);
+    display: flex;
+    justify-content: space-around;
+    height: 420px;
+   
+}
+
+.Fam img{
+    height: 30rem ;
+    padding-top: 50px;
+}
+
+.Info{
+    padding-top: 145px;
+    color: white;
+}
+
+.Threeboxes{
+    display: flex;
+    justify-content: space-around;
+}
+
+.Wedifferent{
+    padding-left: 78px;
+}
+
+.Findout{
+    display: flex;
+    justify-content: space-around;
+    background-color:  hsl(256, 26%, 20%);
+    height: 180px;
+margin-left: 73PX;
+margin-right: 73px;
+}
+
+.Hww{
+height: 30px;
+
+}
+
+.Vp{
+    height: 30px;
+    width: 100px;
+    background-color:  hsl(0, 0%, 98%);
+    border-style: none;
+}
+
+.button{
+    padding-top: 70px;
+   
+}
+
+li button{
+    background-color: white;
+   border-radius: 1px;
+   height: 30px;
+   
+}
+.Find{
+    padding-top: 25px;
+    color: white;
+}
+
+.Container3{
+    display: flex;
+    justify-content: space-between;
+   margin-left: 73px;
+margin-right: 71px;
+}
+
+.Icons img{
+    padding: 3px;
+}
+
+hr{
+    margin-left: 73px;
+    margin-right: 73px;
+}
+h5{
+    color: grey;
+}
